@@ -1,0 +1,13 @@
+# Chi dung de an rac he thong khi lam viec voi repo
+/CON
+/Thumbs.db
+/desktop.ini
+*.swp
+
+# Dinh dang dataset (anh / label) - chi giu metadata, manifest va README
+FINAL_SUBMISSION/01_dataset/**/images/
+FINAL_SUBMISSION/01_dataset/**/labels/
+/solution/ /export/ /work/ /firmware/ /logs/ /models/ /results/ /analysis/ /configs/ /Ultralytics/
+.session_*.md
+/weights/
+*.npy
