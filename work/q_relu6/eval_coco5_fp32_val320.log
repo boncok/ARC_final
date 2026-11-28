@@ -1,4 +1,0 @@
-[torch] qat_sup_coco5.pt: ReLU6 modules=1 device=xpu:0
-YOLO11_p2_liteC summary (fused): 134 layers, 194,535 parameters, 0 gradients, 3.1 GFLOPs
-[xpu_patch] NMS patched to CPU
-saved F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\q_relu6\real_coco5_val320.npz (320 images)

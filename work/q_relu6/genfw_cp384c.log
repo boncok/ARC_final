@@ -1,7 +1,0 @@
-WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1795808448.753301   11528 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
-WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1795808449.855013   11528 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
-[FW] model_config.h: RESOLVER_SIZE=16, DET_ARENA_KB=2560, ops=14
-[FW] ops: ADD, BATCH_MATMUL, CONCATENATION, CONV_2D, DEPTHWISE_CONV_2D, LOGISTIC, MAX_POOL_2D, MUL, PAD, RESHAPE, RESIZE_NEAREST_NEIGHBOR, SOFTMAX, STRIDED_SLICE, TRANSPOSE
-[FW] arena estimate: {'n_tensors': 526, 'n_operators': 271, 'non_const_tensor_bytes_naive': 17321456, 'peak_live_tensor_bytes': 1988736, 'peak_at_op': 3, 'tensor_meta_bytes': 58912, 'arena_estimate_bytes': 2252412, 'arena_estimate_kb': 2200, 'const_weight_bytes': 241045}

@@ -1,1 +1,0 @@
-{"ms_det":2201,"ms_intent":72,"cached":0,"dets":[{"c":"toy_car","s":0.609,"b":[0.1056,0.3724,0.4762,0.9251]},{"c":"toy_car","s":0.582,"b":[0.4967,0.3281,0.8946,0.8943]}],"intent":"LIST","answer":"Có 3 loại đối tượng: chai, chuột, xe đồ chơi."}

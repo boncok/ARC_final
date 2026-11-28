@@ -1,116 +1,0 @@
-[xpu_patch] NMS patched to CPU
-[thread_loader] patched InfiniteDataLoader workers=6 prefetch=4
-[QATS] model=F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\q_relu6\relu6_init.pt silu=0 params=197433
-New https://pypi.org/project/ultralytics/8.4.218 available  Update with 'pip install -U ultralytics'
-Ultralytics 8.4.198  Python-3.12.16 torch-2.9.1+xpu XPU:0 (Intel(R) Arc(TM) B580 Graphics)
-[34m[1mengine\trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=16, bgr=0.0, box=7.5, cache=ram, cfg=None, channels_last=None, classes=None, close_mosaic=5, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=0.01, copy_paste=0.0, copy_paste_mode=flip, cos_lr=True, cutmix=0.0, data=F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\ds_local\data.yaml, degrees=5.0, deterministic=False, device=xpu:0, dfl=1.5, dgrad=0.5, dis=2.0, distill_model=F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\models\teacher_q_m320_best.pt, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=1, erasing=0.4, exist_ok=True, fliplr=0.5, flipud=0.0, format=torchscript, fraction=0.02, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=320, iou=0.7, kobj=1.0, line_width=None, lr0=0.006, lrf=0.01, mask_ratio=4, max_det=100, mixup=0.1, mode=train, model=F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\q_relu6\relu6_init.pt, momentum=0.937, mosaic=0.5, multi_scale=0.0, name=qatsup_smoke, nbs=64, nms=None, opset=None, optimize=False, optimizer=MuSGD, overlap_mask=True, patience=0, perspective=0.0, plots=False, pose=12.0, pretrained=True, profile=False, project=F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\runs\q_relu6, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\runs\q_relu6\qatsup_smoke, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.7, seed=2024, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, time=None, tracker=tracktrack.yaml, translate=0.15, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=1.0, warmup_momentum=0.8, weight_decay=0.0005, workers=0, workspace=None
-WARNING no model scale passed. Assuming scale='n'.
-
-                   from  n    params  module                                       arguments                     
-  0                  -1  1       928  ultralytics.nn.modules.conv.Conv             [3, 32, 3, 2]                 
-  1                  -1  1      9280  ultralytics.nn.modules.conv.Conv             [32, 32, 3, 2]                
-  2                  -1  2      2832  ultralytics.nn.modules.block.C3k2            [32, 32, 2, False, 0.25]      
-  3                  -1  1      9280  ultralytics.nn.modules.conv.Conv             [32, 32, 3, 2]                
-  4                  -1  2      2832  ultralytics.nn.modules.block.C3k2            [32, 32, 2, False, 0.25]      
-  5                  -1  1     11600  ultralytics.nn.modules.conv.Conv             [32, 40, 3, 2]                
-  6                  -1  2      4380  ultralytics.nn.modules.block.C3k2            [40, 40, 2, False, 0.25]      
-  7                  -1  1     11584  ultralytics.nn.modules.conv.Conv             [40, 32, 3, 2]                
-  8                  -1  2      9088  ultralytics.nn.modules.block.C3k2            [32, 32, 2, True]             
-  9                  -1  1      2656  ultralytics.nn.modules.block.SPPF            [32, 32, 5]                   
- 10                  -1  2      6496  ultralytics.nn.modules.block.C2PSA           [32, 32, 2]                   
- 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
- 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
- 13                  -1  2     13560  ultralytics.nn.modules.block.C3k2            [72, 40, 2, False]            
- 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
- 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
- 16                  -1  2      9184  ultralytics.nn.modules.block.C3k2            [72, 32, 2, False]            
- 17                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
- 18             [-1, 2]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
- 19                  -1  2      8928  ultralytics.nn.modules.block.C3k2            [64, 32, 2, False]            
- 20                  -1  1      9280  ultralytics.nn.modules.conv.Conv             [32, 32, 3, 2]                
- 21            [-1, 16]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
- 22                  -1  2      8928  ultralytics.nn.modules.block.C3k2            [64, 32, 2, False]            
- 23                  -1  1      9280  ultralytics.nn.modules.conv.Conv             [32, 32, 3, 2]                
- 24            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
- 25                  -1  2     13560  ultralytics.nn.modules.block.C3k2            [72, 40, 2, False]            
- 26        [19, 22, 25]  1    193437  ultralytics.nn.modules.head.Detect           [7, 16, None, [32, 32, 40]]   
-YOLO11_p2_liteC summary: 243 layers, 197,433 parameters, 197,417 gradients, 3.3 GFLOPs
-
-Transferred 667/667 items from pretrained weights
-Freezing layer 'model.26.dfl.conv.weight'
-[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
-[34m[1mAMP: [0mchecks passed 
-[kd-aligned] offset=1 student_levels=[22, 25, 26] teacher_levels=[16, 19, 22, 23] dis=2.0 student_ch=[32, 40] teacher_ch=[256, 512, 512]
-[kd-aligned2] class-logit KD enabled dis_cls=2.0
-[kd-v20] P2 cosine KD student_l=19 teacher_l=2 ch 32->256 grid=(80, 80) dis_p2=0.5 proj_params=74240
-[34m[1mtrain: [0mFast image access  (ping: 0.0±0.0 ms, read: 1418.2±274.0 MB/s, size: 75.8 KB)
-[K[34m[1mtrain: [0mScanning F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\ds_local\labels\train.cache... 114 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 114/114  0.0s
-[K[34m[1mtrain: [0mCaching images (0.0GB RAM): 100% ━━━━━━━━━━━━ 114/114 4.3Kit/s 0.0s
-[34m[1mval: [0mFast image access  (ping: 0.0±0.0 ms, read: 1403.8±315.1 MB/s, size: 77.3 KB)
-[K[34m[1mval: [0mScanning F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\ds_local\labels\vc.cache... 320 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 320/320  0.0s
-[K[34m[1mval: [0mCaching images (0.1GB RAM): 100% ━━━━━━━━━━━━ 320/320 4.0Kit/s 0.1s
-[34m[1moptimizer:[0m MuSGD(lr=0.006, momentum=0.937) with parameter groups 215 weight(decay=0.0), 235 weight(decay=0.0005), 233 bias(decay=0.0)
-[QATS] wrapped student convs model=109 ema=109; calibrating 20 batches
-[QATS] observers frozen after 8 batches
-Using 114 train, 320 val images for fraction=0.02 at imgsz=320
-Using 0 dataloader workers
-Logging results to [1mF:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\runs\q_relu6\qatsup_smoke[0m
-Starting training for 1 epochs...
-Closing dataloader mosaic
-F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\kd_aligned2.py:58: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
-Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
-  print(f"[kd-aligned2] s{tuple(sp.shape)} t{tuple(tp.shape)} bce={float(term):.4f}", flush=True)
-[kd-aligned2] s(16, 7, 1600) t(16, 7, 1600) bce=0.0107
-
-      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss   dis_loss  Instances       Size
-[K        1/1      1.76G      1.458      1.501      1.322       3.14        103        320: 0% ──────────── 0/8  16.7s[K        1/1      1.76G      1.462      1.536      1.356      3.088        103        320: 12% ━─────────── 1/8 1.4it/s 16.9s<5.1s[K        1/1      1.76G      1.443      1.545      1.335      3.083        107        320: 25% ━━━───────── 2/8 2.3it/s 17.1s<2.6s[K        1/1      1.76G      1.395      1.503       1.29      3.085        113        320: 37% ━━━━──────── 3/8 2.6it/s 17.4s<1.9s[K        1/1      1.76G      1.384      1.516      1.284      3.084         99        320: 50% ━━━━━━────── 4/8 3.0it/s 17.7s<1.3s[K        1/1      1.76G      1.402       1.55      1.294      3.097        106        320: 62% ━━━━━━━───── 5/8 3.5it/s 17.9s<0.9s[K        1/1      1.76G      1.401      1.519      1.299      3.094        106        320: 75% ━━━━━━━━━─── 6/8 3.7it/s 18.1s<0.5s[K        1/1      1.76G      1.329      1.455       1.26      3.087         15        320: 87% ━━━━━━━━━━── 7/8 2.6it/s 27.2s<0.4s[K        1/1      1.76G      1.329      1.455       1.26      3.087         15        320: 100% ━━━━━━━━━━━━ 8/8 3.4s/it 27.2s
-[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 10% ━─────────── 1/10 5.7s/it 1.7s<51.7s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 20% ━━────────── 2/10 1.6s/it 2.3s<12.5s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 30% ━━━╸──────── 3/10 1.0s/it 2.9s<7.0s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 4/10 1.3it/s 3.4s<4.8s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 5/10 1.4it/s 4.0s<3.5s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 60% ━━━━━━━───── 6/10 1.5it/s 4.5s<2.7s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 7/10 1.6it/s 5.1s<1.9s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 80% ━━━━━━━━━╸── 8/10 1.6it/s 5.7s<1.3s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 9/10 1.6it/s 6.3s<0.6s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 10/10 1.5it/s 6.9s
-                   all        320       2263      0.464      0.237      0.262      0.174
-
-1 epochs completed in 0.011 hours.
-Optimizer stripped from F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\runs\q_relu6\qatsup_smoke\weights\last.pt, 19.1MB
-Optimizer stripped from F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\runs\q_relu6\qatsup_smoke\weights\best.pt, 19.1MB
-
-Validating F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\runs\q_relu6\qatsup_smoke\weights\best.pt...
-Ultralytics 8.4.198  Python-3.12.16 torch-2.9.1+xpu XPU:0 (Intel(R) Arc(TM) B580 Graphics)
-Traceback (most recent call last):
-  File "F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\q_relu6\train_qat_sup.py", line 93, in <module>
-    r = y.train(
-        ^^^^^^^^
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\ultralytics\engine\model.py", line 901, in train
-    self.trainer.train()
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\ultralytics\engine\trainer.py", line 263, in train
-    self._do_train()
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\ultralytics\engine\trainer.py", line 702, in _do_train
-    self.final_eval()
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\ultralytics\engine\trainer.py", line 1027, in final_eval
-    self.metrics = self.validator(model=model)
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\torch\utils\_contextlib.py", line 120, in decorate_context
-    return func(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\ultralytics\engine\validator.py", line 188, in __call__
-    model = AutoBackend(
-            ^^^^^^^^^^^^
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\ultralytics\utils\torch_utils.py", line 100, in disable
-    return fn(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\ultralytics\nn\autobackend.py", line 251, in __init__
-    self.backend = self._BACKEND_MAP[format](model, **backend_kwargs)
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\ultralytics\nn\backends\pytorch.py", line 46, in __init__
-    super().__init__(weight, device, fp16)
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\ultralytics\nn\backends\base.py", line 105, in __init__
-    self.load_model(weight)
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\ultralytics\nn\backends\pytorch.py", line 62, in load_model
-    model = model.fuse(verbose=self.verbose) if isinstance(model, BaseModel) else model.fuse()
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\ultralytics\nn\tasks.py", line 264, in fuse
-    m.conv = fuse_conv_and_bn(m.conv, m.bn)  # update conv
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\ultralytics\utils\torch_utils.py", line 397, in fuse_conv_and_bn
-    conv.weight, conv.bias, bn.running_mean, bn.running_var, bn.eps, bn.weight, bn.bias
-    ^^^^^^^^^^^
-  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\venv\Lib\site-packages\torch\nn\modules\module.py", line 1964, in __getattr__
-    raise AttributeError(
-AttributeError: 'QInner' object has no attribute 'weight'

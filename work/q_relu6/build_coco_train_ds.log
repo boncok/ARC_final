@@ -1,8 +1,0 @@
-target=25150 sel=10000 neg=600
-extracted 2000/10600
-extracted 4000/10600
-extracted 6000/10600
-extracted 8000/10600
-extracted 10000/10600
-boxes per class: {0: 9726, 1: 8040, 2: 6289, 3: 1893, 4: 3372}
-images written: 10600

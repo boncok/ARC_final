@@ -1,4 +1,0 @@
-#pragma once
-/* AUTO-GENERATED from model_int8_v2b.tflite - do not edit. */
-extern const unsigned char det_model[];
-extern const unsigned int det_model_len;
