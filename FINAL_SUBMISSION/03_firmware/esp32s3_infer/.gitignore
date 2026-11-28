@@ -1,8 +1,6 @@
+# managed_components/ chua esp-tflite-micro (dependency theo dependencies.lock),
+# KHONG commit theo cach chuan cua ESP-IDF; o day commit san de build lai duoc
+# ma khong can mang. Go dong duoi neu muon de idf.py tu tai.
+#managed_components/
 build/
-managed_components/
-sdkconfig
 sdkconfig.old
-.impeccable/
-__pycache__/
-.ipynb_checkpoints/
-.vscode/
