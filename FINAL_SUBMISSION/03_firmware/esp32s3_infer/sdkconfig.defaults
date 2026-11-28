@@ -1,0 +1,31 @@
+CONFIG_IDF_TARGET="esp32s3"
+# Board kit N8R16: 8 MB flash + 16 MB PSRAM Octal; app 4 MB (binary ~2 MB).
+# Cau hinh 8 MB van chay tot tren module 16 MB (chi dung 8 MB dau) -> an toan ca hai.
+CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+# esp-nn: conv/fc int8 dung SIMD (tang toc Intent int8; detect giu int16 de giu do chinh xac).
+CONFIG_ESP_TFLITE_MICRO_USE_ESP_NN=y
+
+# PSRAM bat buoc: arena detection ~4.5 MB (model int16 3 muc) + 192 KB bo dem ung vien.
+# N8R16 / N16R8 = Octal PSRAM 80 MHz. Module Quad -> doi CONFIG_SPIRAM_MODE_QUAD=y.
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_80M=y
+CONFIG_SPIRAM_TRY_ALLOCATE_WIFI_LWIP=y
+
+CONFIG_HTTPD_MAX_REQ_HDR_LEN=1024
+CONFIG_LWIP_MAX_SOCKETS=16
+
+# Vong chung ket: ESP32 phat Access Point (khong Internet). SSID trong -> bat AP ngay
+# khi khoi dong (khong cho 20 s ket noi STA). AP: "ESP32S3-INFER" / "12345678".
+CONFIG_WIFI_SSID=""
+
+# Camera OV7670 (lay tu ov7670_webcam): DMA thang vao PSRAM, task camera o core 1
+CONFIG_OV7670_SUPPORT=y
+CONFIG_CAMERA_PSRAM_DMA=y
+CONFIG_CAMERA_CORE1=y
+CONFIG_ESP32S3_DATA_CACHE_64KB=y
+CONFIG_ESP32S3_DATA_CACHE_LINE_64B=y
