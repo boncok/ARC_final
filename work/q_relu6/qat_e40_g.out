@@ -1,0 +1,12 @@
+[QATR] loading work/q_relu6/e40.pt
+[QATR] wrapped 116 conv sites
+[QATR] observer warmup on 256 images
+[QATR] froze 123 module + 109 hook observers
+F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\export\relu6\qat_relu6.py:222: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  run += float(loss)
+[QATR] ep1/4 train=0.05795 val=0.05028 (71.2s)
+[QATR] ep2/4 train=0.05153 val=0.05209 (131.0s)
+[QATR] ep3/4 train=0.04802 val=0.05206 (190.9s)
+[QATR] ep4/4 train=0.04527 val=0.04296 (250.7s)
+[QATR] best val 0.04296 -> export/relu6/qat_e40_g.pt; done in 4.2 min

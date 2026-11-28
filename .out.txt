@@ -1,0 +1,1 @@
+ERR spawnSync F:/tele/edge-ai-challenge-2026-lan-2/_env/tfvenv/Scripts/python.exe EPERM

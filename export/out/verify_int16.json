@@ -1,0 +1,138 @@
+{
+  "artifact": "model_int16.tflite",
+  "note": "int16 activations + int8 weights, full-integer; QAT distillation + DFL 2-D softmax",
+  "tflite_bytes": 530032,
+  "tflite_mb": 0.53,
+  "limit_bytes": 1500000,
+  "params_raw": 196749,
+  "params_fused": 194021,
+  "dtype": "int16 activations (input/output int16), int8 weights per-channel",
+  "n_images": 120,
+  "map50": {
+    "torch_fp32": 0.9727982874839302,
+    "onnx_fp32": 0.972809539917245,
+    "tflite_int8": 0.9710272785958021
+  },
+  "map50_95": {
+    "torch_fp32": 0.862195817728175,
+    "onnx_fp32": 0.8622048779836406,
+    "tflite_int8": 0.8606889982613986
+  },
+  "fp32_torch": {
+    "model": "export/qat/qat_best.pt",
+    "n_images": 120,
+    "n_boxes": 4129,
+    "map50": 0.9727982874839302,
+    "map50_95": 0.862195817728175,
+    "ms_per_image_end2end": 39.725341399510704,
+    "conf": 0.0005,
+    "iou": 0.65,
+    "max_det": 100,
+    "per_class_ap50": {
+      "0": 0.9954370660352844,
+      "1": 0.9571577284650891,
+      "2": 0.9722089913439611,
+      "3": 0.968708842261768,
+      "4": 0.9723515624636407,
+      "5": 0.989648118571344,
+      "6": 0.954075703246424
+    }
+  },
+  "delta_int8_vs_torch": -0.0017710088881280894,
+  "delta_int8_vs_onnx": -0.0017822613214428795,
+  "ms_per_image": {
+    "torch_end2end_cpu": 39.725341399510704,
+    "onnx_fp32": {
+      "ms_per_image_end2end": 10.88805166664315
+    },
+    "tflite_int8": {
+      "ms_per_image_end2end": 121.70631333328856,
+      "ms_per_image_invoke_only": 120.18277916680138
+    }
+  },
+  "per_class_ap50": {
+    "0": 0.9926200787594041,
+    "1": 0.9596186641652457,
+    "2": 0.9722584733658297,
+    "3": 0.963282040875566,
+    "4": 0.9679417430579259,
+    "5": 0.9879678932427634,
+    "6": 0.9535020567038806
+  },
+  "parity_onnx_vs_torch": {
+    "onnx_vs_torch_p0": {
+      "max_abs": 1.4007091522216797e-06,
+      "mean_abs": 2.5395555880436405e-08
+    },
+    "onnx_vs_torch_p1": {
+      "max_abs": 1.0728836059570312e-06,
+      "mean_abs": 2.98753413119357e-08
+    },
+    "onnx_vs_torch_p2": {
+      "max_abs": 6.467103958129883e-06,
+      "mean_abs": 5.244099199330776e-08
+    }
+  },
+  "parity_quant_vs_onnx_mean_abs": [
+    0.006039743777364492,
+    0.011234906502068043,
+    0.03833651542663574
+  ],
+  "ops_unique": [
+    "ADD",
+    "BATCH_MATMUL",
+    "CONCATENATION",
+    "CONV_2D",
+    "DEPTHWISE_CONV_2D",
+    "LOGISTIC",
+    "MAX_POOL_2D",
+    "MUL",
+    "PAD",
+    "QUANTIZE",
+    "REDUCE_MAX",
+    "RESHAPE",
+    "RESIZE_NEAREST_NEIGHBOR",
+    "SOFTMAX",
+    "STRIDED_SLICE",
+    "SUB",
+    "SUM",
+    "TRANSPOSE"
+  ],
+  "op_counts": {
+    "CONCATENATION": 22,
+    "PAD": 7,
+    "CONV_2D": 101,
+    "LOGISTIC": 104,
+    "MUL": 136,
+    "STRIDED_SLICE": 38,
+    "TRANSPOSE": 64,
+    "ADD": 38,
+    "QUANTIZE": 47,
+    "MAX_POOL_2D": 3,
+    "RESHAPE": 27,
+    "BATCH_MATMUL": 4,
+    "SOFTMAX": 5,
+    "DEPTHWISE_CONV_2D": 14,
+    "RESIZE_NEAREST_NEIGHBOR": 3,
+    "SUM": 3,
+    "SUB": 9,
+    "REDUCE_MAX": 3
+  },
+  "n_operators": 628,
+  "resolver_size": 18,
+  "fused_activations": [],
+  "tflm_unsupported": [],
+  "arena": {
+    "n_tensors": 920,
+    "n_operators": 628,
+    "non_const_tensor_bytes_naive": 41860640,
+    "peak_live_tensor_bytes": 2949120,
+    "peak_at_op": 4,
+    "tensor_meta_bytes": 103040,
+    "arena_estimate_bytes": 3357376,
+    "arena_estimate_kb": 3279,
+    "const_weight_bytes": 257590
+  },
+  "arena_kb": 3584,
+  "verify_source": "export/_exp/qat2dv2/int16/verify_int8.json"
+}

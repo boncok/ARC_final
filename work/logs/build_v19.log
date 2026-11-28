@@ -1,0 +1,4 @@
+[xpu_patch] NMS patched to CPU
+raw: 179494 dets / 4000 imgs
+post: 91163 dets (22.8/img) @ conf=0.0005 iou=0.65 max_det=100
+wrote submission_kd_v19.csv

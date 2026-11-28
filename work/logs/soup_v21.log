@@ -1,0 +1,30 @@
+[xpu_patch] NMS patched to CPU
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+last.pt                                       0.9822   0.8801 A  0.9796 B  0.9847   12s
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+best.pt                                       0.9816   0.8797 A  0.9786 B  0.9845    9s
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+epoch150.pt                                   0.9816   0.8803 A  0.9786 B  0.9845    9s
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+best.pt                                       0.9817   0.8777 A  0.9811 B  0.9824    9s
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+last.pt                                       0.9819   0.8776 A  0.9814 B  0.9824    9s
+start best single: last.pt 0.9822
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+last.pt+last.pt                               0.0000   0.0000 A  0.0000 B  0.0000    2s
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+last.pt+best.pt                               0.0000   0.0000 A  0.0000 B  0.0000    2s
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+last.pt+best.pt                               0.9817   0.8798 A  0.9786 B  0.9847    9s
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+last.pt+epoch150.pt                           0.9816   0.8799 A  0.9786 B  0.9846    9s
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+w(2,)                                         0.9822   0.8801 A  0.9796 B  0.9847    8s
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+w(3,)                                         0.9822   0.8801 A  0.9796 B  0.9847    8s
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+w(2,)                                         0.9822   0.8801 A  0.9796 B  0.9847    9s
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+w(3,)                                         0.9822   0.8801 A  0.9796 B  0.9847    8s
+BEST ['last.pt'] [1] 0.9822 0.8801 A 0.9796 B 0.9847
+SAVED work\soups\soup_v21.pt

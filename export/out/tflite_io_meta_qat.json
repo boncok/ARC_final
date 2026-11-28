@@ -1,0 +1,58 @@
+{
+  "input": [
+    {
+      "name": "serving_default_images:0",
+      "shape": [
+        1,
+        240,
+        320,
+        3
+      ],
+      "dtype": "<class 'numpy.int8'>",
+      "scale": 0.003921568859368563,
+      "zero_point": -128
+    }
+  ],
+  "outputs": [
+    {
+      "name": "PartitionedCall:1",
+      "shape": [
+        1,
+        32,
+        40,
+        12
+      ],
+      "dtype": "<class 'numpy.int8'>",
+      "scale": 0.004098197445273399,
+      "zero_point": -125
+    },
+    {
+      "name": "PartitionedCall:0",
+      "shape": [
+        1,
+        64,
+        80,
+        12
+      ],
+      "dtype": "<class 'numpy.int8'>",
+      "scale": 0.004149452317506075,
+      "zero_point": -123
+    },
+    {
+      "name": "PartitionedCall:2",
+      "shape": [
+        1,
+        16,
+        20,
+        12
+      ],
+      "dtype": "<class 'numpy.int8'>",
+      "scale": 0.005791351664811373,
+      "zero_point": -114
+    }
+  ],
+  "bytes": 449992,
+  "per_channel": true,
+  "calib_n": 250,
+  "new_quantizer": false
+}

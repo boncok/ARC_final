@@ -1,0 +1,114 @@
+nohup: ignoring input
+Setting IDF_PATH: F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf
+Checking Python compatibility
+Adding ESP-IDF tools to PATH...
+
+Name                           Value                                                                                   
+----                           -----                                                                                   
+OPENOCD_SCRIPTS                F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\openocd-esp32\v0.12.0...
+IDF_CCACHE_ENABLE              1                                                                                       
+ESP_ROM_ELF_DIR                F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\esp-rom-elfs\20240305\  
+IDF_PYTHON_ENV_PATH            F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\python_env\idf5.2_py3.12_env  
+ESP_IDF_VERSION                5.2                                                                                     
+IDF_DEACTIVATE_FILE_PATH       F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\tmpmup3arowidf_10484               
+
+Added to PATH
+-------------
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\xtensa-esp-elf-gdb\16.2_20250324\xtensa-esp-elf-gdb\bin
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\xtensa-esp-elf\esp-13.2.0_20250707\xtensa-esp-elf\bin
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\riscv32-esp-elf\esp-13.2.0_20250707\riscv32-esp-elf\bin
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\esp32ulp-elf\2.35_20220830\esp32ulp-elf\bin
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\cmake\3.30.2\bin
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\openocd-esp32\v0.12.0-esp32-20250707\openocd-esp32\bin
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\ninja\1.12.1\
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\idf-exe\1.0.3\
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\ccache\4.11.2\ccache-4.11.2-windows-x86_64
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\dfu-util\0.11\dfu-util-0.11-win64
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\python_env\idf5.2_py3.12_env\Scripts
+F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\tools
+Checking if Python packages are up to date...
+Start-Process : Access is denied
+At F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\export.ps1:74 char:1
++ Start-Process -Wait -NoNewWindow -FilePath "python" -Args "`"$IDF_PAT ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Start-Process], Win32Exception
+    + FullyQualifiedErrorId : System.ComponentModel.Win32Exception,Microsoft.PowerShell.Commands.StartProcessCommand
+ 
+
+Done! You can now compile ESP-IDF projects.
+Go to the project directory and run:
+    idf.py build
+
+
+Python requirements are satisfied.
+Constraint file: F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\espidf.constraints.v5.2.txt
+Requirement files:
+ - F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\tools\requirements\requirements.core.txt
+Python being checked: F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\python_env\idf5.2_py3.12_env\Scripts\python.exe
+Executing action: all (aliases: build)
+Running ninja in directory F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\firmware\baseline\build
+Executing "ninja all"...
+Traceback (most recent call last):
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\tools\idf.py", line 855, in <module>
+    main()
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\tools\idf.py", line 745, in main
+    cli(argv, prog_name=PROG, complete_var=SHELL_COMPLETE_VAR)
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\python_env\idf5.2_py3.12_env\Lib\site-packages\click\core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\python_env\idf5.2_py3.12_env\Lib\site-packages\click\core.py", line 1082, in main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\python_env\idf5.2_py3.12_env\Lib\site-packages\click\core.py", line 1729, in invoke
+    return _process_result(rv)
+           ^^^^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\python_env\idf5.2_py3.12_env\Lib\site-packages\click\core.py", line 1666, in _process_result
+    value = ctx.invoke(self._result_callback, value, **ctx.params)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\python_env\idf5.2_py3.12_env\Lib\site-packages\click\core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\tools\idf.py", line 640, in execute_tasks
+    task(ctx, global_args, task.action_args)
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\tools\idf.py", line 212, in __call__
+    self.callback(self.name, context, global_args, **action_args)
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\tools\idf_py_actions\core_ext.py", line 34, in build_target
+    run_target(target_name, args, force_progression=GENERATORS[args.generator].get('force_progression', False))
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\tools\idf_py_actions\tools.py", line 493, in run_target
+    RunTool(generator_cmd[0], generator_cmd + [target_name], args.build_dir, env, custom_error_handler, hints=not args.no_hints,
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\tools\idf_py_actions\tools.py", line 313, in __call__
+    process, stderr_output_file, stdout_output_file = asyncio.run(self.run_command(self.args, env_copy))
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\python\cpython-3.12.16-windows-x86_64-none\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\python\cpython-3.12.16-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\python\cpython-3.12.16-windows-x86_64-none\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\tools\idf_py_actions\tools.py", line 345, in run_command
+    p = await asyncio.create_subprocess_exec(*cmd, env=env_copy, limit=1024 * 256, cwd=self.cwd, stdout=asyncio.subprocess.PIPE,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\python\cpython-3.12.16-windows-x86_64-none\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\python\cpython-3.12.16-windows-x86_64-none\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\python\cpython-3.12.16-windows-x86_64-none\Lib\asyncio\windows_events.py", line 400, in _make_subprocess_transport
+    transp = _WindowsSubprocessTransport(self, protocol, args, shell,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\python\cpython-3.12.16-windows-x86_64-none\Lib\asyncio\base_subprocess.py", line 36, in __init__
+    self._start(args=args, shell=shell, stdin=stdin, stdout=stdout,
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\python\cpython-3.12.16-windows-x86_64-none\Lib\asyncio\windows_events.py", line 878, in _start
+    self._proc = windows_utils.Popen(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\python\cpython-3.12.16-windows-x86_64-none\Lib\asyncio\windows_utils.py", line 141, in __init__
+    stdout_rh, stdout_wh = pipe(overlapped=(True, False))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\tele\edge-ai-challenge-2026-lan-2\_env\python\cpython-3.12.16-windows-x86_64-none\Lib\asyncio\windows_utils.py", line 63, in pipe
+    h2 = _winapi.CreateFile(
+         ^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied

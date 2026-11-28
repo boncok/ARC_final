@@ -1,0 +1,30 @@
+[xpu_patch] NMS patched to CPU
+model                                      mAP50 mAP50-95       A       B    boxes   sec
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+epoch60.pt                                0.9323   0.7632  0.9326  0.9330    21140    21
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+epoch80.pt                                0.9367   0.7840  0.9387  0.9362    18255    17
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+epoch100.pt                               0.9482   0.8015  0.9514  0.9460    18253    16
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+epoch120.pt                               0.9473   0.8048  0.9485  0.9471    16773    15
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+epoch140.pt                               0.9521   0.8099  0.9528  0.9523    16165    14
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+epoch160.pt                               0.9548   0.8131  0.9552  0.9551    15425    14
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+epoch180.pt                               0.9556   0.8153  0.9564  0.9559    15046    13
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+epoch200.pt                               0.9569   0.8171  0.9580  0.9568    14662    13
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+epoch220.pt                               0.9574   0.8177  0.9578  0.9578    14487    13
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+epoch240.pt                               0.9576   0.8184  0.9584  0.9574    14076    13
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+epoch260.pt                               0.9583   0.8201  0.9591  0.9581    13711    13
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+last.pt                                   0.9593   0.8215  0.9601  0.9591    13268    13
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+best.pt                                   0.9588   0.8209  0.9591  0.9590    13251    13
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+soup_v12.pt                               0.9565   0.8203  0.9575  0.9562    11445    12

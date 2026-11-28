@@ -1,0 +1,14 @@
+# Dataset manifest for domain-adaptation training.
+# Replace __DATASET_ROOT__ with the absolute path of this 01_dataset folder
+# (training/run_detect_transfer.sh does this automatically).
+path: __DATASET_ROOT__
+train: train_da2.txt
+val: val_vc/images
+names:
+  0: bottle
+  1: cup
+  2: phone
+  3: book
+  4: mouse
+  5: box
+  6: toy_car

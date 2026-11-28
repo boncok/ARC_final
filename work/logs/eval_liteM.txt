@@ -1,0 +1,8 @@
+[xpu_patch] NMS patched to CPU
+model                                      mAP50 mAP50-95       A       B    boxes   sec
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+best.pt                                   0.9825   0.8800  0.9797  0.9852    14300    17
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+last.pt                                   0.9829   0.8803  0.9804  0.9854    14223    14
+WARNING imgsz=[240, 320] must be multiple of max stride 32, updating to [256, 320]
+best.pt                                   0.9825   0.8779  0.9822  0.9829    14419    14

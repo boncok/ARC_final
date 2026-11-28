@@ -1,0 +1,7 @@
+[xpu_patch] NMS patched to CPU
+[thread_loader] patched InfiniteDataLoader workers=6 prefetch=4
+Traceback (most recent call last):
+  File "F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\q_relu6\train_qat_sup.py", line 44, in <module>
+    _orig_fuse = Conv.fuse
+                 ^^^^^^^^^
+AttributeError: type object 'Conv' has no attribute 'fuse'

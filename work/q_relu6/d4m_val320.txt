@@ -1,0 +1,1281 @@
+[xpu_patch] NMS patched to CPU
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334
+[da4_val320]                       mAP50=0.9495  mAP50-95=0.8481
+da4_val320: mAP50=0.9495 mAP50-95=0.8481 | count-exact=0.936 MAE=0.066 | box P=0.972 R=0.946
+   per-class exact: bottle=0.97 cup=0.94 phone=0.92 book=0.91 mouse=0.93 box=0.96 toy_car=0.93
+   pred/gt counts : bottle=323/330 cup=293/308 phone=352/352 book=306/320 mouse=312/325 box=289/294 toy_car=327/334

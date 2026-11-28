@@ -1,0 +1,23 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795521270.963632   16748 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795521272.165537   16748 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+F:\tele\edge-ai-challenge-2026-lan-2\_env\tfvenv\Lib\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+
+images=400 | champ boxes=2558 int8 boxes=2608
+count agreement @tableD: 0.883 | mean |diff|=0.128 | imgs with diff=169/400
+int8 precision (matched/all int8): 0.901 | class mismatch=131 (5.0%)
+recall of champion boxes (same-class IoU>=0.5): 0.918
+score int8-champ on matched: mean=+0.066 p10=+0.011
+mean IoU matched: 0.901 p10=0.842
+aggregated counts int8/champ: bottle=335/358 cup=381/388 phone=410/398 book=317/324 mouse=363/366 box=311/306 toy_car=390/372
+[champ_fp32]                       mAP50=0.9496  mAP50-95=0.8681
+champ_fp32: mAP50=0.9496 mAP50-95=0.8681
+[int8rawq2]                        mAP50=0.8498  mAP50-95=0.6827
+int8rawq2: mAP50=0.8498 mAP50-95=0.6827

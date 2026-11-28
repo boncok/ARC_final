@@ -1,0 +1,28 @@
+# YOLO11 P2-P4 with capacity-rebalanced head (DetectLite); explicit channels
+nc: 7
+depth_multiple: 1.0
+width_multiple: 1.0
+backbone:
+  - [-1, 1, Conv, [16, 3, 2]]            # 0  P1/2
+  - [-1, 1, Conv, [16, 3, 2]]            # 1  P2/4
+  - [-1, 2, C3k2, [16, False, 0.25]]     # 2
+  - [-1, 1, Conv, [32, 3, 2]]            # 3  P3/8
+  - [-1, 2, C3k2, [32, False, 0.25]]     # 4
+  - [-1, 1, Conv, [64, 3, 2]]            # 5  P4/16
+  - [-1, 2, C3k2, [64, True]]            # 6
+  - [-1, 1, SPPF, [64, 5]]               # 7
+  - [-1, 2, C2PSA, [64]]                 # 8
+head:
+  - [-1, 1, nn.Upsample, [None, 2, "nearest"]]   # 9
+  - [[-1, 6], 1, Concat, [1]]                    # 10  P3 cat
+  - [-1, 2, C3k2, [64, False]]                   # 11  P3/8 top
+  - [-1, 1, nn.Upsample, [None, 2, "nearest"]]   # 12
+  - [[-1, 4], 1, Concat, [1]]                    # 13  P2 cat
+  - [-1, 2, C3k2, [32, False]]                   # 14  P2/4  <- detect
+  - [-1, 1, Conv, [32, 3, 2]]                    # 15
+  - [[-1, 11], 1, Concat, [1]]                   # 16  P3 cat
+  - [-1, 2, C3k2, [64, False]]                   # 17  P3/8  <- detect
+  - [-1, 1, Conv, [64, 3, 2]]                    # 18
+  - [[-1, 8], 1, Concat, [1]]                    # 19  P4 cat
+  - [-1, 2, C3k2, [64, False]]                   # 20  P4/16 <- detect
+  - [[14, 17, 20], 1, Detect, [nc]]  # 21

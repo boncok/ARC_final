@@ -1,0 +1,19 @@
+{
+  "settings_version": "0.0.8",
+  "datasets_dir": "F:\\tele\\edge-ai-challenge-2026-lan-2\\FINAL_VONG_LOAI\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "5ade4bda65e26d82fb3fce3f96e765d4d572f5133630ce2f0286abba1429845c",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "mlflow": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

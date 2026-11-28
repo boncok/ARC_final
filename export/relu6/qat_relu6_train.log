@@ -1,0 +1,28 @@
+[QATR] loading work/runs/q_relu6/relu6base/weights/best.pt
+[QATR] wrapped 116 conv sites
+[QATR] observer warmup on 256 images
+[QATR] froze 123 module + 109 hook observers
+F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\export\relu6\qat_relu6.py:222: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  run += float(loss)
+[QATR] ep1/20 train=0.07082 val=0.07812 (112.7s)
+[QATR] ep2/20 train=0.08295 val=0.08115 (197.3s)
+[QATR] ep3/20 train=0.08880 val=0.07601 (265.0s)
+[QATR] ep4/20 train=0.08311 val=0.07146 (343.4s)
+[QATR] ep5/20 train=0.08269 val=0.08180 (453.1s)
+[QATR] ep6/20 train=0.08338 val=0.07658 (534.3s)
+[QATR] ep7/20 train=0.08062 val=0.08915 (606.0s)
+[QATR] ep8/20 train=0.07631 val=0.06673 (687.1s)
+[QATR] ep9/20 train=0.07450 val=0.10318 (766.4s)
+[QATR] ep10/20 train=0.07391 val=0.07689 (831.4s)
+[QATR] ep11/20 train=0.07043 val=0.06562 (896.0s)
+[QATR] ep12/20 train=0.06623 val=0.06418 (960.9s)
+[QATR] ep13/20 train=0.06705 val=0.08795 (1025.0s)
+[QATR] ep14/20 train=0.06469 val=0.06435 (1089.3s)
+[QATR] ep15/20 train=0.06436 val=0.08987 (1153.6s)
+[QATR] ep16/20 train=0.06198 val=0.05574 (1215.9s)
+[QATR] ep17/20 train=0.05929 val=0.05700 (1279.2s)
+[QATR] ep18/20 train=0.05803 val=0.05822 (1342.7s)
+[QATR] ep19/20 train=0.05670 val=0.05321 (1404.9s)
+[QATR] ep20/20 train=0.05184 val=0.05137 (1468.9s)
+[QATR] best val 0.05137 -> export/relu6/qat_relu6.pt; done in 24.5 min

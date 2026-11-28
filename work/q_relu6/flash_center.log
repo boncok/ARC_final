@@ -1,0 +1,157 @@
+Setting IDF_PATH: F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf
+Checking Python compatibility
+Adding ESP-IDF tools to PATH...
+
+Name                           Value                                                                                   
+----                           -----                                                                                   
+OPENOCD_SCRIPTS                F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\openocd-esp32\v0.12.0...
+IDF_CCACHE_ENABLE              1                                                                                       
+ESP_ROM_ELF_DIR                F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\esp-rom-elfs\20240305\  
+IDF_PYTHON_ENV_PATH            F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\python_env\idf5.2_py3.12_env  
+ESP_IDF_VERSION                5.2                                                                                     
+IDF_DEACTIVATE_FILE_PATH       F:\tele\edge-ai-challenge-2026-lan-2\_env\tmp\tmpk6u_20h2idf_18660                      
+
+Added to PATH
+-------------
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\xtensa-esp-elf-gdb\16.2_20250324\xtensa-esp-elf-gdb\bin
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\xtensa-esp-elf\esp-13.2.0_20250707\xtensa-esp-elf\bin
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\riscv32-esp-elf\esp-13.2.0_20250707\riscv32-esp-elf\bin
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\esp32ulp-elf\2.35_20220830\esp32ulp-elf\bin
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\cmake\3.30.2\bin
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\openocd-esp32\v0.12.0-esp32-20250707\openocd-esp32\bin
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\ninja\1.12.1\
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\idf-exe\1.0.3\
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\ccache\4.11.2\ccache-4.11.2-windows-x86_64
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\dfu-util\0.11\dfu-util-0.11-win64
+F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\python_env\idf5.2_py3.12_env\Scripts
+F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\tools
+Checking if Python packages are up to date...
+Python requirements are satisfied.
+Constraint file: F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\espidf.constraints.v5.2.txt
+Requirement files:
+ - F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\tools\requirements\requirements.core.txt
+Python being checked: F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\python_env\idf5.2_py3.12_env\Scripts\python.exe
+
+Done! You can now compile ESP-IDF projects.
+Go to the project directory and run:
+    idf.py build
+
+
+Executing action: flash
+Running ninja in directory F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\firmware\baseline\build
+Executing "ninja flash"...
+[1/5] C:\Windows\system32\cmd.exe /C "cd /D F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\firmware\baseline\build\esp-idf\esptool_py && F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\python_env\idf5.2_py3.12_env\Scripts\python.exe F:/tele/edge-ai-challenge-2026-lan-2/_env/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app F:/tele/edge-ai-challenge-2026-lan-2/FINAL_VONG_LOAI/firmware/baseline/build/partition_table/partition-table.bin F:/tele/edge-ai-challenge-2026-lan-2/FINAL_VONG_LOAI/firmware/baseline/build/esp32s3_infer.bin"
+esp32s3_infer.bin binary size 0x1b3d40 bytes. Smallest app partition is 0x400000 bytes. 0x24c2c0 bytes (57%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] C:\Windows\system32\cmd.exe /C "cd /D F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\firmware\baseline\build\bootloader\esp-idf\esptool_py && F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\python_env\idf5.2_py3.12_env\Scripts\python.exe F:/tele/edge-ai-challenge-2026-lan-2/_env/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 F:/tele/edge-ai-challenge-2026-lan-2/FINAL_VONG_LOAI/firmware/baseline/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5490 bytes. 0x2b70 bytes (34%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] C:\Windows\system32\cmd.exe /C "cd /D F:\tele\edge-ai-challenge-2026-lan-2\_env\esp-idf\components\esptool_py && F:\tele\edge-ai-challenge-2026-lan-2\_env\espressif-tools\tools\cmake\3.30.2\bin\cmake.exe -D IDF_PATH=F:/tele/edge-ai-challenge-2026-lan-2/_env/esp-idf -D SERIAL_TOOL=F:/tele/edge-ai-challenge-2026-lan-2/_env/espressif-tools/python_env/idf5.2_py3.12_env/Scripts/python.exe;;F:/tele/edge-ai-challenge-2026-lan-2/_env/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32s3 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=F:/tele/edge-ai-challenge-2026-lan-2/FINAL_VONG_LOAI/firmware/baseline/build -P F:/tele/edge-ai-challenge-2026-lan-2/_env/esp-idf/components/esptool_py/run_serial_tool.cmake"
+esptool.py --chip esp32s3 -p COM6 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 8MB 0x0 bootloader/bootloader.bin 0x10000 esp32s3_infer.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.13.0
+Serial port COM6
+Connecting...
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: 7c:4f:ad:2a:97:b8
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x001c3fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 21648 bytes to 13316...
+Writing at 0x00000000... (100 %)
+Wrote 21648 bytes (13316 compressed) at 0x00000000 in 0.5 seconds (effective 318.1 kbit/s)...
+Hash of data verified.
+Compressed 1785152 bytes to 1196583...
+Writing at 0x00010000... (1 %)
+Writing at 0x0001d5b9... (2 %)
+Writing at 0x000298ba... (4 %)
+Writing at 0x000304bd... (5 %)
+Writing at 0x0003496d... (6 %)
+Writing at 0x00038ea6... (8 %)
+Writing at 0x0003d31d... (9 %)
+Writing at 0x0004179c... (10 %)
+Writing at 0x00045c12... (12 %)
+Writing at 0x0004c824... (13 %)
+Writing at 0x00050d8d... (14 %)
+Writing at 0x00055c81... (16 %)
+Writing at 0x0005a246... (17 %)
+Writing at 0x0005e93d... (18 %)
+Writing at 0x0006352c... (20 %)
+Writing at 0x000754dd... (21 %)
+Writing at 0x00084cfd... (22 %)
+Writing at 0x00092492... (24 %)
+Writing at 0x00096c38... (25 %)
+Writing at 0x0009af98... (27 %)
+Writing at 0x0009f0ac... (28 %)
+Writing at 0x000a31bc... (29 %)
+Writing at 0x000a7356... (31 %)
+Writing at 0x000ab4e7... (32 %)
+Writing at 0x000af69e... (33 %)
+Writing at 0x000b3846... (35 %)
+Writing at 0x000b7a02... (36 %)
+Writing at 0x000bbba0... (37 %)
+Writing at 0x000bfce2... (39 %)
+Writing at 0x000c761d... (40 %)
+Writing at 0x000ce2bc... (41 %)
+Writing at 0x000d938d... (43 %)
+Writing at 0x000e004c... (44 %)
+Writing at 0x000e5e62... (45 %)
+Writing at 0x000eb7dc... (47 %)
+Writing at 0x000f2567... (48 %)
+Writing at 0x000f78dc... (50 %)
+Writing at 0x000fcd98... (51 %)
+Writing at 0x00101d78... (52 %)
+Writing at 0x00106e5b... (54 %)
+Writing at 0x0010c3a8... (55 %)
+Writing at 0x00111921... (56 %)
+Writing at 0x00117175... (58 %)
+Writing at 0x0011c1ad... (59 %)
+Writing at 0x00121688... (60 %)
+Writing at 0x00127355... (62 %)
+Writing at 0x0012ddf0... (63 %)
+Writing at 0x00134818... (64 %)
+Writing at 0x0013a318... (66 %)
+Writing at 0x0013f8e2... (67 %)
+Writing at 0x00145074... (68 %)
+Writing at 0x0014a495... (70 %)
+Writing at 0x0014f8de... (71 %)
+Writing at 0x00154a1e... (72 %)
+Writing at 0x0015a11f... (74 %)
+Writing at 0x0015f8a7... (75 %)
+Writing at 0x00164de8... (77 %)
+Writing at 0x0016a290... (78 %)
+Writing at 0x0016fba4... (79 %)
+Writing at 0x00175366... (81 %)
+Writing at 0x0017a4b7... (82 %)
+Writing at 0x0017f82e... (83 %)
+Writing at 0x00184a28... (85 %)
+Writing at 0x00189b34... (86 %)
+Writing at 0x0018ec68... (87 %)
+Writing at 0x00193f19... (89 %)
+Writing at 0x00199686... (90 %)
+Writing at 0x0019ec63... (91 %)
+Writing at 0x001a76b2... (93 %)
+Writing at 0x001acfd7... (94 %)
+Writing at 0x001b2ab1... (95 %)
+Writing at 0x001b866a... (97 %)
+Writing at 0x001be2e4... (98 %)
+Writing at 0x001c3a8d... (100 %)
+Wrote 1785152 bytes (1196583 compressed) at 0x00010000 in 28.5 seconds (effective 500.5 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 105...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (105 compressed) at 0x00008000 in 0.0 seconds (effective 602.7 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+Done

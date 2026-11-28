@@ -1,0 +1,2 @@
+objects 320 80 bgs 2394 342
+done F:\tele\edge-ai-challenge-2026-lan-2\FINAL_VONG_LOAI\work\synth2\320x240
