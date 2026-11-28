@@ -101,3 +101,6 @@ mont_*.jpg
 
 /.session_*
 mont_*.jpg
+
+# Windows device name artifact (do 1 script ghi nham ra file ten "CON" <90 bytes)
+/CON
